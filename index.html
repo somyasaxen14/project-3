@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Elements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Web Elements</h1>
+        <p>JavaScript DOM Manipulation Project</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Dark Mode -->
+        <div class="card">
+            <h2>🌙 Dark Mode</h2>
+            <button id="themeBtn">Enable Dark Mode</button>
+        </div>
+
+        <!-- Counter -->
+        <div class="card">
+            <h2>🔢 Counter</h2>
+            <h1 id="count">0</h1>
+
+            <button id="increase">+</button>
+            <button id="decrease">-</button>
+            <button id="reset">Reset</button>
+        </div>
+
+        <!-- Show Hide -->
+        <div class="card">
+            <h2>👀 Show / Hide Text</h2>
+
+            <p id="message">
+                Welcome to my JavaScript Interactive Project.
+            </p>
+
+            <button id="toggleBtn">Hide Text</button>
+        </div>
+
+        <!-- Background -->
+        <div class="card">
+            <h2>🎨 Change Background</h2>
+
+            <button id="bgBtn">
+                Random Background
+            </button>
+        </div>
+
+        <!-- Digital Clock -->
+        <div class="card">
+            <h2>🕒 Digital Clock</h2>
+
+            <h1 id="clock">
+                00:00:00
+            </h1>
+        </div>
+
+        <div class="card">
+            <h2>🖼️ Image Slider</h2>
+            <div class="slider">
+    <img src="images/img-1.jpg" class="active">
+    <img src="images/img-2.jpg">
+    <img src="images/img-3.jpg">
+</div>
+
+<button id="prevBtn">Previous</button>
+<button id="nextBtn">Next</button>
+        </div>
+
+        <!-- Contact Form -->
+<div class="card">
+    <h2>📩 Contact Form</h2>
+
+    <input type="text" id="name" placeholder="Enter Name"><br><br>
+
+    <input type="email" id="email" placeholder="Enter Email"><br><br>
+
+    <button id="submitBtn">Submit</button>
+
+    <p id="result"></p>
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
